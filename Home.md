@@ -1,3 +1,3 @@
 Welcome to the NHilo wiki!
 
-[Configuration](../Configuration)
+[Configuration](../wiki/Configuration)
