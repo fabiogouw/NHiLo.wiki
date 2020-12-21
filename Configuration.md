@@ -6,8 +6,8 @@ NHilo follows the flexible configuration model of .NET Core / .NET 5 since versi
 {
   "ConnectionStrings": {
       "myDB": {
-         "ConnectionString": "Data Source=|DataDirectory|\\Database1.sdf;Persist Security Info=False;",
-             "ProviderName": "System.Data.SqlServerCe.4.0"
+         "ConnectionString": "Server=myServerAddress;Database=myDataBase;User Id=myUsername;Password=myPassword;",
+             "ProviderName": "Microsoft.Data.SqlClient"
       }
   },
   "NHilo": {
@@ -58,6 +58,5 @@ In this case, the provider name must be supplied in the NHilo's configuration sc
 
 - **Microsoft.Data.SqlClient** for SQL Server
 - **MySql.Data.MySqlClient** for MySQL
-- **System.Data.SqlServerCe.3.5** and **System.Data.SqlServerCe.4.0** for SQL Server CE
 - **System.Data.OracleClient** for Oracle
 - **NHilo.InMemory** for testing-only purpose, it uses the memory of the application processes and it's not persisted in disk
