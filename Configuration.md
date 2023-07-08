@@ -57,6 +57,6 @@ In this case, the provider name must be supplied in the NHilo's configuration sc
 ## Available Data Providers
 
 - **Microsoft.Data.SqlClient** for SQL Server
-- **MySql.Data.MySqlClient** for MySQL
+- **MySqlConnector** for MySQL
 - **System.Data.OracleClient** for Oracle
 - **NHilo.InMemory** for testing-only purpose, it uses the memory of the application processes and it's not persisted in disk
