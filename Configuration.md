@@ -20,6 +20,7 @@ NHilo follows the flexible configuration model of .NET Core / .NET 5 since versi
      "EntityColumnName": "",
      "StorageType": "",
      "ObjectPrefix": "",
+     "EntityNameValidationTimeout": 1000
      "Entities": [
          { "name": "", "maxLo" : 10 }   
      ]
@@ -50,6 +51,7 @@ In this case, the provider name must be supplied in the NHilo's configuration sc
 - **EntityColumnName** allows you to specify the name of the entity name column that will hold the "hi" value for each entity. It's important if you project needs to follow some corporate database naming rules. The default value is "ENTITY"
 - **StorageType** for SQL Server, defines if the hi values will be stored in the database using tables (the default option) or sequences.
 - **ObjectPrefix** for SQL Server and sequences, defines the prefix of the names of the sequences. The default value is "SQ_HiLo_".
+- **EntityNameValidationTimeout** (optional) allows the override of the default timeout for entity name validation (10ms). Set it for a higher value, like 100ms, if you're receiving EntityNameValidationTimedOut errors.
 - **Entities** groups the configuration of each entity. It's optional too and it's useful if you need a specific maxlo value for a given entity.
   - **Name** is the name of the entity which this configuration will be applied.
   - **MaxLo** is the max "lo" number for the given entity.
